@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <style>
+        .font-cinzel {
+            font-family: 'Cinzel', serif;
+        }
+
+        .font-inter {
+            font-family: 'Inter', sans-serif;
+        }
+
+        @keyframes infinite-scroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(calc(-50% - 6px));
+            }
+        }
+
+        .animate-infinite-scroll {
+            animation: infinite-scroll 25s linear infinite;
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-100 font-inter">
+
+    <header class="w-full">
+        <!-- Top Contact Bar -->
+        <div class="bg-[#0b1c36] text-white text-xs sm:text-sm py-2 px-4 sm:px-8 border-b border-slate-800">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-end gap-x-6 gap-y-2">
+                <!-- Location -->
+                <div class="flex items-center gap-1.5 text-slate-200 hover:text-white transition">
+                    <svg class="w-4 h-4 text-pink-500 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                    </svg>
+                    <span>PS ABACUS, Newtown Kolkata 700156</span>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-center gap-1.5 text-slate-200 hover:text-white transition">
+                    <svg class="w-4 h-4 text-pink-500 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                    <a href="tel:+919088210993" class="hover:underline">+91 9088210993</a>
+                </div>
+
+                <!-- Email -->
+                <div class="flex items-center gap-1.5 text-slate-200 hover:text-white transition">
+                    <svg class="w-4 h-4 text-purple-300 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                    <a href="mailto:enquiry@thecollegeadmission.com"
+                        class="hover:underline">enquiry@thecollegeadmission.com</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="bg-white shadow-md relative z-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex items-center justify-between gap-4">
+
+                <!-- Logo Section -->
+                <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+
+                    <div class="w-14 h-16 sm:w-16 sm:h-20 flex flex-col items-center justify-center shrink-0">
+                        <img src="images/footer.png" alt="logo" />
+                    </div>
+
+                    <!-- Brand Text -->
+                    <div class="flex flex-col">
+                        <span
+                            class="font-cinzel text-lg sm:text-2xl font-bold tracking-tight text-[#0b1c36] leading-none">
+                            THE COLLEGE ADMISSION
+                        </span>
+                        <div class="flex items-center gap-2 mt-1.5">
+                            <div class="h-px bg-slate-400 flex-1"></div>
+                            <span
+                                class="text-[10px] sm:text-xs font-semibold tracking-[0.25em] text-slate-500 uppercase">
+                                EDUTECH SERVICES
+                            </span>
+                            <div class="h-px bg-slate-400 flex-1"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Navigation Links & CTA -->
+                <div class="flex items-center gap-6 lg:gap-8">
+                    <!-- Links -->
+                    <div
+                        class="hidden md:flex items-center text-[#1e293b] font-semibold text-sm lg:text-base divide-x divide-slate-400">
+                        <a href="#" class="px-3 hover:text-red-700 transition">Overview</a>
+                        <a href="#" class="px-3 hover:text-red-700 transition">Engineering</a>
+                        <a href="#" class="px-3 hover:text-red-700 transition">Medical</a>
+                        <a href="#" class="px-3 hover:text-red-700 transition">Nursing</a>
+                        <a href="#" class="pl-3 hover:text-red-700 transition">Management</a>
+                    </div>
+
+                    <!-- Apply Button -->
+                    <a href="#apply"
+                        class="bg-[#b91c1c] hover:bg-[#991b1b] text-white text-sm sm:text-base font-bold px-6 py-2.5 rounded-lg shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 whitespace-nowrap">
+                        Apply Now
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- main section -->
+    <main>
+        <!-- banner section -->
+        <section
+            class="relative min-h-[640px] lg:min-h-[700px] flex items-center py-12 lg:py-16 px-4 sm:px-8 overflow-hidden bg-[#0b1c36]">
+
+            <div class="absolute inset-0 z-0">
+                <img src="images/new_banner1.jpeg" alt="Students on campus"
+                    class="w-full h-full object-cover object-center" />
+                <div class="absolute inset-0 bg-gradient-to-r from-[#071324]/90 via-[#0b1c36]/75 to-amber-500/20"></div>
+            </div>
+
+            <div class="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <div class="lg:col-span-7 text-white space-y-6">
+
+                    <div
+                        class="inline-flex items-center px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-medium tracking-wide">
+                        Trusted Admission Guidance &amp; Student Support Services
+                    </div>
+
+                    <h1 class="font-serif text-3.5xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] tracking-tight">
+                        Your Journey in Top Universities Across India &amp; Abroad
+                    </h1>
+
+                    <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-normal max-w-2xl leading-relaxed">
+                        Expert counselling and end-to-end support for <strong class="text-white font-semibold">MBBS •
+                            B.Sc Nursing • Engineering • Management</strong> — Transparent process, verified colleges,
+                        and complete support till joining.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#counselling"
+                            class="bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold px-6 py-3 rounded-lg shadow-lg hover:shadow-red-900/30 transition transform hover:-translate-y-0.5 text-sm sm:text-base">
+                            Get Free Counselling
+                        </a>
+                        <a href="#colleges"
+                            class="bg-white hover:bg-slate-100 text-[#0b1c36] font-bold px-6 py-3 rounded-lg shadow transition transform hover:-translate-y-0.5 text-sm sm:text-base border border-slate-200">
+                            View Top Colleges
+                        </a>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-3 text-xs sm:text-sm font-medium">
+                        <div
+                            class="inline-flex items-center gap-1.5 backdrop-blur-sm px-3 py-1.5 rounded-2xl border border-white/10 text-emerald-300">
+                            <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-slate-100">Verified Universities</span>
+                        </div>
+
+                        <div
+                            class="inline-flex items-center gap-1.5 backdrop-blur-sm px-3 py-1.5 rounded-2xl border border-white/10 text-emerald-300">
+                            <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-slate-100">Transparent Process</span>
+                        </div>
+
+                        <div
+                            class="inline-flex items-center gap-1.5 backdrop-blur-sm px-3 py-1.5 rounded-2xl border border-white/10 text-emerald-300">
+                            <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span class="text-slate-100">End-to-End Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- right side from -->
+                <div class="lg:col-span-5 w-full max-w-md mx-auto lg:ml-auto">
+                    <div class="bg-white rounded-2xl shadow-2xl p-6 sm:p-8 border-t-4 border-amber-500 relative">
+
+                        <div class="mb-5">
+                            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 leading-tight">
+                                Free Counselling Form
+                            </h2>
+                            <p class="text-xs sm:text-sm text-slate-500 mt-1">
+                                We will contact you shortly (working hours).
+                            </p>
+                        </div>
+
+                        <form class="space-y-4" onsubmit="event.preventDefault();">
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Student Name</label>
+                                <input type="text" placeholder="Enter student name"
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-slate-800 placeholder-slate-400 transition"
+                                    required />
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Phone Number</label>
+                                <input type="tel" placeholder="10-digit mobile"
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-slate-800 placeholder-slate-400 transition"
+                                    required />
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">State Preference</label>
+                                <div class="relative">
+                                    <select
+                                        class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-slate-700 transition appearance-none cursor-pointer">
+                                        <option value="" disabled selected>Select state</option>
+                                        <option value="wb">West Bengal</option>
+                                        <option value="ka">Karnataka</option>
+                                        <option value="mh">Maharashtra</option>
+                                        <option value="tn">Tamil Nadu</option>
+                                        <option value="abroad">Abroad</option>
+                                    </select>
+                                    <div
+                                        class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                d="M19 9l-7 7-7-7"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Message
+                                    (Optional)</label>
+                                <input type="text" placeholder="Budget / College preference"
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-slate-800 placeholder-slate-400 transition" />
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold py-3 rounded-lg shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 text-sm sm:text-base mt-2">
+                                Submit
+                            </button>
+
+                            <div class="flex items-start gap-2 pt-1">
+                                <input type="checkbox" id="terms" checked
+                                    class="mt-0.5 rounded text-red-600 focus:ring-red-500 border-slate-300 cursor-pointer" />
+                                <label for="terms"
+                                    class="text-[11px] sm:text-xs text-slate-600 cursor-pointer select-none leading-tight">
+                                    I agree to the <a href="#"
+                                        class="text-slate-900 font-semibold hover:underline">Terms &amp; Conditions</a>
+                                    and <a href="#" class="text-slate-900 font-semibold hover:underline">Privacy
+                                        Policy</a>
+                                </label>
+                            </div>
+
+                            <div
+                                class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-600 font-medium">
+                                <a href="tel:+919088210993"
+                                    class="flex items-center gap-1 hover:text-red-700 transition">
+                                    <svg class="w-3.5 h-3.5 text-pink-600" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                                    </svg>
+                                    <span>+91 9088210993</span>
+                                </a>
+                                <a href="mailto:enquiry@thecollegeadmission.com"
+                                    class="flex items-center gap-1 hover:text-red-700 transition">
+                                    <svg class="w-3.5 h-3.5 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                    </svg>
+                                    <span>Email</span>
+                                </a>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fixed right-4 bottom-6 z-50 flex flex-col gap-3">
+                <a href="#" aria-label="WhatsApp"
+                    class="w-11 h-11 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-lg transition transform hover:scale-110">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+                    </svg>
+                </a>
+                <a href="tel:+919088210993" aria-label="Call"
+                    class="w-11 h-11 bg-[#1e293b] hover:bg-red-700 text-white rounded-full flex items-center justify-center shadow-lg transition transform hover:scale-110">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path
+                            d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- TCAES section -->
+        <!-- Floating Feature Bar & Welcome Section Container -->
+        <div class="relative bg-[#07182f] text-white pt-24 pb-20 px-4 sm:px```html
+            <section class=" relative bg-[#071b3b] text-white pt-16 pb-20 px-4 sm:px-6 lg:px-8">
+            <!-- Top Floating Feature Bar -->
+            <div class="max-w-6xl mx-auto -mt-24 mb-16">
+                <div
+                    class="bg-white text-gray-900 rounded-2xl shadow-xl p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
+
+                    <!-- Item 1 -->
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center shrink-0">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-base text-gray-900 leading-tight">Entrance Guidance</h4>
+                            <p class="text-xs text-gray-500 mt-1">Course &amp; eligibility support</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center shrink-0">
+                            D
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-base text-gray-900 leading-tight">Documentation</h4>
+                            <p class="text-xs text-gray-500 mt-1">End-to-end paperwork help</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center shrink-0">
+                            S
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-base text-gray-900 leading-tight">Scholarship Help</h4>
+                            <p class="text-xs text-gray-500 mt-1">Fees &amp; loan assistance</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center shrink-0">
+                            H
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-base text-gray-900 leading-tight">Hostel Selection</h4>
+                            <p class="text-xs text-gray-500 mt-1">Campus &amp; stay guidance</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Main Content Area -->
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="text-3xl sm:text-4xl lg:text-4xl font-extrabold tracking-tight mb-8">
+                    Welcome to The College Admission Edutech Services (TCAES)
+                </h2>
+
+                <div
+                    class="space-y-3 text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl mx-auto font-normal">
+                    <p>
+                        Guiding students since 2012 with trusted counselling, educational guidance, and complete
+                        admission assistance services across India.
+                    </p>
+                    <p>
+                        We assist students and parents with admission guidance for various private universities and
+                        professional institutions across India, subject to the eligibility criteria, admission policies,
+                        and regulatory guidelines of the respective institutions.
+                    </p>
+                    <p>
+                        Our experienced counselling team supports students throughout the admission process, including
+                        course selection, documentation guidance, application assistance, and institutional procedures,
+                        ensuring a transparent and professional experience for students and parents.
+                    </p>
+                    <p>
+                        All admissions are processed strictly in accordance with university rules, eligibility
+                        requirements, and applicable regulations.
+                    </p>
+                </div>
+
+                <!-- Stat Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 text-slate-900">
+
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-xl py-6 px-4 shadow-md text-center">
+                        <h3 class="text-xl font-bold text-blue-600">Since 2012</h3>
+                        <p class="text-xs font-semibold text-slate-800 mt-2">Admission Guidance Experience</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-xl py-6 px-4 shadow-md text-center">
+                        <h3 class="text-xl font-bold text-blue-600">1000+ Students</h3>
+                        <p class="text-xs font-semibold text-slate-800 mt-2">Successfully Guided</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-xl py-6 px-4 shadow-md text-center">
+                        <h3 class="text-xl font-bold text-blue-600">Pan India</h3>
+                        <p class="text-xs font-semibold text-slate-800 mt-2">Private Universities Network</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="bg-white rounded-xl py-6 px-4 shadow-md text-center">
+                        <h3 class="text-xl font-bold text-blue-600">End-to-End</h3>
+                        <p class="text-xs font-semibold text-slate-800 mt-2">Counselling to Enrollment</p>
+                    </div>
+
+                </div>
+            </div>
+            </section>
+        </div>
+
+        <!-- career path -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#EFF3F8]">
+            <!-- Heading & Subtitle -->
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0b1c36] tracking-tight uppercase">
+                    Choose Your Career Path
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Select your program and get a clear view of eligibility, entrance exams, fee range, and top
+                    private college options.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Card 1: Engineering -->
+                <div
+                    class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-4 border-t-4 border-[#E7B93E] flex flex-col justify-between">
+                    <div>
+                        <!-- Badges -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span
+                                class="bg-[#0b1c36] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                                Engineering
+                            </span>
+                            <span
+                                class="bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+                                B.Tech / B.E.
+                            </span>
+                        </div>
+
+                        <!-- Image Slider (Card remains static, only images slide) -->
+                        <div
+                            class="swiper mySwiper rounded-xl overflow-hidden aspect-[4/3] w-full mb-4 relative bg-slate-100 shadow-inner">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="images/engineering_college_3.webp" alt="JIS University"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/management_college_5.webp" alt="Sathyabama University"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Details Grid -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs mb-4">
+                            <div class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Duration</span>
+                                <span class="font-bold text-slate-800 text-sm">4 Years</span>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Eligibility</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight block">PCM: 45% -
+                                    60%</span>
+                                <span class="text-slate-500 text-[10px]">PCB: 45% - 60%</span>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Entrance</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight block">JEE, STATE,
+                                    DIRECT</span>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Fees Range</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight block">1.5 lakh – 6
+                                    lakhs/ yearly</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <a href="#engineering"
+                        class="w-full block text-center bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold py-2.5 rounded-lg text-sm shadow transition">
+                        View Colleges
+                    </a>
+                </div>
+
+                <!-- Card 2: Medical -->
+                <div
+                    class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-4 border-t-4 border-[#E7B93E] flex flex-col justify-between">
+                    <div>
+                        <!-- Badges -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span
+                                class="bg-[#0b1c36] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                                Medical
+                            </span>
+                            <span
+                                class="bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+                                NEET. 2026 Intake
+                            </span>
+                        </div>
+
+                        <!-- Image Slider -->
+                        <div
+                            class="swiper mySwiper rounded-xl overflow-hidden aspect-[4/3] w-full mb-4 relative bg-slate-100 shadow-inner">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="images/medical_college_1.webp" alt="JIMS Hospital"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/medical_college_2.webp" alt="ACS Medical College"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Details Grid -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs mb-4">
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Duration</span>
+                                <span class="font-bold text-slate-800 text-sm">5 Years</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Eligibility</span>
+                                <span class="font-bold text-slate-800 text-xs">PCB 50%+</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Entrance</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight">NEET
+                                    (Required)</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Fees Range</span>
+                                <span class="font-bold text-slate-800 text-xs">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <a href="#medical"
+                        class="w-full block text-center bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold py-2.5 rounded-lg text-sm shadow transition">
+                        View Colleges
+                    </a>
+                </div>
+
+                <!-- Card 3: Nursing -->
+                <div
+                    class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-4 border-t-4 border-[#E7B93E] flex flex-col justify-between">
+                    <div>
+                        <!-- Badges -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span
+                                class="bg-[#0b1c36] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                                Nursing
+                            </span>
+                            <span
+                                class="bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+                                Private Colleges
+                            </span>
+                        </div>
+
+                        <!-- Image Slider -->
+                        <div
+                            class="swiper mySwiper rounded-xl overflow-hidden aspect-[4/3] w-full mb-4 relative bg-slate-100 shadow-inner">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="images/nursing_college_4.webp" alt="Nursing Campus"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/engineering_college_3.webp" alt="AIMSRC Campus"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Details Grid -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs mb-4">
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Duration</span>
+                                <span class="font-bold text-slate-800 text-sm">4 Years</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Eligibility</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight">PCB 50%
+                                    (Required)</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Entrance</span>
+                                <span class="font-bold text-slate-800 text-[11px]">state/college</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Fees Range</span>
+                                <span class="font-bold text-slate-800 text-xs">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <a href="#nursing"
+                        class="w-full block text-center bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold py-2.5 rounded-lg text-sm shadow transition">
+                        View Colleges
+                    </a>
+                </div>
+
+                <!-- Card 4: Management -->
+                <div
+                    class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 p-4 border-t-4 border-[#E7B93E] flex flex-col justify-between">
+                    <div>
+                        <!-- Badges -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span
+                                class="bg-[#0b1c36] text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                                Management
+                            </span>
+                            <span
+                                class="bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+                                CAT/MAT/CMAT
+                            </span>
+                        </div>
+
+                        <!-- Image Slider -->
+                        <div
+                            class="swiper mySwiper rounded-xl overflow-hidden aspect-[4/3] w-full mb-4 relative bg-slate-100 shadow-inner">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="images/medical_college_2.webp" alt="Ramaiah University"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="images/medical_college_1.webp" alt="Symbiosis University"
+                                        class="w-full h-full object-cover" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Details Grid -->
+                        <div class="grid grid-cols-2 gap-2 text-center text-xs mb-4">
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Duration</span>
+                                <span class="font-bold text-slate-800 text-sm">4 Years</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Eligibility</span>
+                                <span class="font-bold text-slate-800 text-[11px]">PCM 45–60%</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Entrance</span>
+                                <span class="font-bold text-slate-800 text-[11px]">Direct</span>
+                            </div>
+                            <div
+                                class="bg-slate-50 border border-slate-100 p-2.5 rounded-lg flex flex-col justify-center">
+                                <span class="block text-slate-400 font-medium text-[11px] mb-0.5">Fees Range</span>
+                                <span class="font-bold text-slate-800 text-[11px] leading-tight block">₹1.5L – ₹6L /
+                                    year</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Button -->
+                    <a href="#management"
+                        class="w-full block text-center bg-[#b91c1c] hover:bg-[#991b1b] text-white font-bold py-2.5 rounded-lg text-sm shadow transition">
+                        View Colleges
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Bottom Brand Ticker List -->
+            <div class="max-w-6xl mx-auto mt-14">
+                <div
+                    class="bg-white rounded-3xl border border-slate-200/80 shadow-sm p-3 sm:p-4 overflow-hidden relative">
+
+                    <!-- Infinite Smooth Auto-Scroll Track -->
+                    <div
+                        class="flex items-center gap-3 w-max animate-infinite-scroll hover:[animation-play-state:paused]">
+
+                        <!-- Primary Set -->
+                        <div class="flex items-center gap-3 shrink-0">
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Manipal</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">DY
+                                Patil</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Amity</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Jain</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Chandigarh
+                                Univ.</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Parul</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">SRM</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">KIIT</span>
+                        </div>
+
+                        <!-- Duplicate Set (Required for a seamless loop) -->
+                        <div class="flex items-center gap-3 shrink-0" aria-hidden="true">
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Manipal</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">DY
+                                Patil</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Amity</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Jain</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Chandigarh
+                                Univ.</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">Parul</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">SRM</span>
+                            <span
+                                class="px-5 py-2 rounded-full border border-slate-200 text-slate-800 text-xs sm:text-sm font-bold bg-white shadow-xs select-none">KIIT</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+
+        <!-- why choose sections -->
+        <section class="py-20 px-4 sm:px-6 lg:px-8 bg-[#f8fafc]">
+            <!-- Header Title & Subtitle -->
+            <div class="max-w-4xl mx-auto text-center mb-14">
+                <h2
+                    class="text-3xl sm:text-4xl lg:text-5xl font-Playfair Display font-bold text-[#0b2545] tracking-tight mb-4">
+                    Why Choose TCAES
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                    Transparent admission support platform designed for parents &amp; students — focused on trust,
+                    verified colleges, and a hassle-free process.
+                </p>
+            </div>
+
+            <!-- 4 Feature Cards Grid -->
+            <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Card 1: Verified Universities -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-start">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <svg class="w-5 h-5 text-slate-900" fill="none" stroke="currentColor" stroke-width="2.5"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                        </svg>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Verified Universities
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                        We work with trusted institutions and keep the process clear from day one.
+                    </p>
+                </div>
+
+                <!-- Card 2: Dedicated Counsellor -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-start">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <svg class="w-5 h-5 text-[#2b1b54]" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Dedicated Counsellor
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                        One point of contact for course selection, timeline, and next steps.
+                    </p>
+                </div>
+
+                <!-- Card 3: Scholarship & Loan Help -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-start">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <span class="text-lg font-bold text-slate-800">₹</span>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Scholarship &amp; Loan Help
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                        Guidance for student credit card / education loans (as applicable).
+                    </p>
+                </div>
+
+                <!-- Card 4: Admission Till Joining -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-start">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <svg class="w-5 h-5 text-indigo-300" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Admission Till Joining
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                        Support continues till reporting, hostel, and final joining at campus.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- choose your academic journey -->
+        <section class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+            <!-- Top Badge & Header -->
+            <div class="max-w-4xl mx-auto text-center mb-14">
+                <div class="inline-block mb-3">
+                    <span
+                        class="bg-blue-50/80 text-[#0b2545] border border-blue-100 text-[11px] font-bold tracking-widest uppercase px-4 py-1.5 rounded-full shadow-xs">
+                        PROGRAMS
+                    </span>
+                </div>
+
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0b1c36] tracking-tight mb-3 font-sans">
+                    Choose Your Academic Journey
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                    Personalized admission guidance for Engineering, Medical, Management and other professional
+                    programs.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Card 1: Engineering -->
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="overflow-hidden aspect-[4/3] w-full">
+                            <img src="images/academy1.avif" alt="Engineering Students"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6">
+                            <h3 class="font-bold text-sm sm:text-base text-[#0b1c36] uppercase tracking-wider mb-2">
+                                ENGINEERING
+                            </h3>
+                            <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                                Guidance for engineering aspirants exploring private university and college options.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Action Link -->
+                    <div class="px-6 pb-6 pt-0">
+                        <a href="#engineering"
+                            class="inline-flex items-center text-[#0b2545] hover:text-red-700 font-bold text-sm transition">
+                            Enquire Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Medical -->
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="overflow-hidden aspect-[4/3] w-full">
+                            <img src="images/academy2.avif" alt="Medical Student with Laptop"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6">
+                            <h3 class="font-bold text-sm sm:text-base text-[#0b1c36] uppercase tracking-wider mb-2">
+                                MEDICAL
+                            </h3>
+                            <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                                Support for B.Sc Nursing and GNM aspirants seeking recognised institutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Action Link -->
+                    <div class="px-6 pb-6 pt-0">
+                        <a href="#medical"
+                            class="inline-flex items-center text-[#0b2545] hover:text-red-700 font-bold text-sm transition">
+                            Enquire Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Management -->
+                <div
+                    class="bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- Card Image -->
+                        <div class="overflow-hidden aspect-[4/3] w-full">
+                            <img src="images/academy3.avif" alt="Graduation Students"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                        </div>
+
+                        <!-- Card Content -->
+                        <div class="p-6">
+                            <h3 class="font-bold text-sm sm:text-base text-[#0b1c36] uppercase tracking-wider mb-2">
+                                MANAGEMENT
+                            </h3>
+                            <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                                Admission information and counselling support for management-related courses.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Action Link -->
+                    <div class="px-6 pb-6 pt-0">
+                        <a href="#management"
+                            class="inline-flex items-center text-[#0b2545] hover:text-red-700 font-bold text-sm transition">
+                            Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#f8fbff] text-slate-900">
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- Top Pill Badge -->
+    <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full text-blue-600 text-xs font-semibold mb-4">
+      <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+      Academics
+    </div>
+
+    <!-- Section Heading & Subtitle -->
+    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#071d49] tracking-tight mb-3 font-sans">
+      Courses &amp; Branches Guidance
+    </h2>
+    <p class="text-slate-500 text-sm sm:text-base max-w-2xl leading-relaxed mb-8">
+      Explore the program areas for which our counsellors provide admission guidance and application support.
+    </p>
+
+    <!-- Search & Filter Controls -->
+    <div class="flex flex-wrap items-center gap-3 mb-8">
+      <!-- Search Input -->
+      <div class="relative flex-1 min-w-[260px] max-w-md">
+        <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-slate-400">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+          </svg>
+        </span>
+        <input 
+          type="text" 
+          placeholder="Search: CSE, AI, Architecture, Civil..." 
+          class="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-white border border-slate-200 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent placeholder-slate-400 text-slate-800 shadow-xs"
+        />
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-[#071d49] text-white shadow-xs hover:bg-slate-900 transition">
+          All
+        </button>
+        <button class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 transition shadow-xs">
+          Engineering
+        </button>
+        <button class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 transition shadow-xs">
+          Medical
+        </button>
+        <button class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 transition shadow-xs">
+          Nursing
+        </button>
+        <button class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50 transition shadow-xs">
+          Management
+        </button>
+      </div>
+    </div>
+
+    <!-- Courses Cards Grid (3x3) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+
+      <!-- Card 1: MBBS -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <!-- Right Background Watermark Gradient Pill -->
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">MBBS</h3>
+            <p class="text-xs text-slate-400">Most popular</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 2: BDS -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">BDS</h3>
+            <p class="text-xs text-slate-400">Dentist</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 3: BAMS -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">BAMS</h3>
+            <p class="text-xs text-slate-400">Ayurvedic</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 4: BHMS -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">BHMS</h3>
+            <p class="text-xs text-slate-400">Homeopathy</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 5: BUMS -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">BUMS</h3>
+            <p class="text-xs text-slate-400">Unani</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 6: BVSc & AH -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">BVSc &amp; AH</h3>
+            <p class="text-xs text-slate-400">Veterinary</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 7: BPT -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition leading-tight">Bachelor of Physiotherapy</h3>
+            <p class="text-xs text-slate-400">(BPT)</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 8: BOT -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition leading-tight">Bachelor of Occupational Therapy</h3>
+            <p class="text-xs text-slate-400">(BOT)</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+      <!-- Card 9: B.Pharm -->
+      <a href="#" class="relative overflow-hidden bg-white hover:bg-gradient-to-r hover:from-white hover:to-blue-50/50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-center justify-between group shadow-xs hover:shadow-md transition">
+        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-blue-100/60 to-transparent pointer-events-none rounded-r-2xl"></div>
+
+        <div class="flex items-center gap-3.5 relative z-10">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V3m0 0l-4 4m4-4l4 4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition">B.Pharm</h3>
+            <p class="text-xs text-slate-400">Bachelor of Pharmacy</p>
+          </div>
+        </div>
+
+        <svg class="w-4 h-4 text-slate-400 group-hover:text-blue-600 transition transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 relative z-10" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+        </svg>
+      </a>
+
+    </div>
+
+    <!-- Bottom Action Button -->
+    <div class="mt-8">
+      <button class="bg-white hover:bg-slate-50 text-slate-900 text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl border border-slate-200/80 shadow-xs hover:shadow transition">
+        Show all departments
+      </button>
+    </div>
+
+  </div>
+</section>
+
+        <!-- admission process -->
+        <section class="py-20 px-4 sm:px-6 lg:px-8 bg-[#f8fafc]">
+            <!-- Header Title & Subtitle -->
+            <div class="max-w-4xl mx-auto text-center mb-14">
+                <h2
+                    class="text-3xl sm:text-4xl lg:text-5xl font-Playfair Display font-bold text-[#0b2545] tracking-tight mb-4">
+                    Admission Process
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                    A simple 5-step process — designed to keep everything smooth, verified and on time.
+                </p>
+            </div>
+
+            <!-- 4 Feature Cards Grid -->
+            <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 place-content-center">
+
+                <!-- Card 1: Verified Universities -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-center">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <!-- <svg class="w-5 h-5 text-slate-900" fill="none" stroke="currentColor" stroke-width="2.5"
+                            viewBox="0 0 24 24">
+                            <!-- <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /> -->
+
+                        <!-- </svg> -->
+                        1
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Free Counselling
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed text-center">
+                        Eligibility, budget & preferences.
+                    </p>
+                </div>
+
+                <!-- Card 2: Dedicated Counsellor -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-center">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <!-- <svg class="w-5 h-5 text-[#2b1b54]" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                        </svg> -->
+                        2
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Documentation
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed text-center">
+                        Forms & compliance support.
+                    </p>
+                </div>
+
+                <!-- Card 3: Scholarship & Loan Help -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-start">
+                    <!-- Icon Container -->
+
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <!-- <svg class="w-5 h-5 text-[#2b1b54]" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                        </svg> -->
+                        3
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        College Selection
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                        Shortlist best options.
+                    </p>
+                </div>
+
+                <!-- Card 4: Admission Till Joining -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-center">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <!-- <svg class="w-5 h-5 text-indigo-300" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                        </svg> -->
+                        4
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Admission Confirm
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed text-center">
+                        Seat confirmation guidance.
+                    </p>
+                </div>
+
+                <!-- Card 5: -->
+                <div
+                    class="bg-white rounded-2xl p-7 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col items-center">
+                    <!-- Icon Container -->
+                    <div
+                        class="w-12 h-12 rounded-xl bg-amber-100/70 text-slate-800 flex items-center justify-center mb-6">
+                        <!-- <svg class="w-5 h-5 text-indigo-300" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" />
+                        </svg> -->
+                        5
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0b2545] mb-2">
+                        Joining Support
+                    </h3>
+                    <p class="text-slate-500 text-xs sm:text-sm leading-relaxed text-center">
+                        Reporting & hostel help.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- student success story -->
+        <section class="py-20 px-4 sm:px-6 lg:px-8 bg-[#EFF3F8]">
+            <!-- Header Title & Subtitle -->
+            <div class="max-w-4xl mx-auto text-center mb-14">
+                <h2
+                    class="text-3xl sm:text-4xl lg:text-5xl font-Playfair Display font-bold text-[#0b2545] tracking-tight mb-4">
+                    Student Success Stories
+                </h2>
+            </div>
+
+
+            <div class="max-w-7xl mx-auto relative px-6 sm:px-10">
+
+                <!-- Prev Button -->
+                <button id="testimonial-prev" aria-label="Previous"
+                    class="absolute left-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white border border-slate-200 rounded-2xl shadow-md hover:shadow-lg flex items-center justify-center text-slate-700 hover:text-black hover:scale-105 active:scale-95 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                    </svg>
+                </button>
+
+                <!-- Next Button -->
+                <button id="testimonial-next" aria-label="Next"
+                    class="absolute right-0 top-1/2 -translate-y-1/2 z-20 w-11 h-11 bg-white border border-slate-200 rounded-2xl shadow-md hover:shadow-lg flex items-center justify-center text-slate-700 hover:text-black hover:scale-105 active:scale-95 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                    </svg>
+                </button>
+
+                <!-- Swiper Carousel Container -->
+                <div class="swiper testimonialSwiper overflow-hidden">
+                    <div class="swiper-wrapper py-4">
+
+                        <!-- Slide 1: Arjun -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white rounded-3xl p-6 sm:p-7 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-100 h-full flex flex-col justify-between select-none">
+                                <div>
+                                    <div class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3.5">
+                                            <div
+                                                class="w-12 h-12 rounded-2xl bg-blue-50 text-[#0b2545] font-bold text-lg flex items-center justify-center shrink-0">
+                                                A
+                                            </div>
+                                            <div>
+                                                <h4 class="text-base font-bold text-slate-900 leading-tight">Arjun
+                                                </h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">MBBS • Nepal</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex text-amber-500 text-sm gap-0.5 shrink-0">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                                        Very supportive team. They guided us from counseling to admission
+                                        confirmation and joining.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Swati -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white rounded-3xl p-6 sm:p-7 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-100 h-full flex flex-col justify-between select-none">
+                                <div>
+                                    <div class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3.5">
+                                            <div
+                                                class="w-12 h-12 rounded-2xl bg-blue-50 text-[#0b2545] font-bold text-lg flex items-center justify-center shrink-0">
+                                                S
+                                            </div>
+                                            <div>
+                                                <h4 class="text-base font-bold text-slate-900 leading-tight">Swati
+                                                </h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">B.Sc Nursing</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex text-amber-500 text-sm gap-0.5 shrink-0">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                                        Clear communication and transparent process. Documents were handled properly
+                                        and on time.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Rohit -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white rounded-3xl p-6 sm:p-7 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-100 h-full flex flex-col justify-between select-none">
+                                <div>
+                                    <div class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3.5">
+                                            <div
+                                                class="w-12 h-12 rounded-2xl bg-blue-50 text-[#0b2545] font-bold text-lg flex items-center justify-center shrink-0">
+                                                R
+                                            </div>
+                                            <div>
+                                                <h4 class="text-base font-bold text-slate-900 leading-tight">Rohit
+                                                </h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">Engineering</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex text-amber-500 text-sm gap-0.5 shrink-0">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                                        Helped me shortlist colleges and guided with fees structure. Smooth
+                                        experience.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4: Priya -->
+                        <div class="swiper-slide h-auto">
+                            <div
+                                class="bg-white rounded-3xl p-6 sm:p-7 shadow-md hover:shadow-xl transition-all duration-300 border border-slate-100 h-full flex flex-col justify-between select-none">
+                                <div>
+                                    <div class="flex items-center justify-between gap-3 mb-4">
+                                        <div class="flex items-center gap-3.5">
+                                            <div
+                                                class="w-12 h-12 rounded-2xl bg-blue-50 text-[#0b2545] font-bold text-lg flex items-center justify-center shrink-0">
+                                                P
+                                            </div>
+                                            <div>
+                                                <h4 class="text-base font-bold text-slate-900 leading-tight">Priya
+                                                </h4>
+                                                <p class="text-xs text-slate-500 mt-0.5">MBA • Bengaluru</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex text-amber-500 text-sm gap-0.5 shrink-0">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                                        Extremely helpful advisors who helped me get admission into top tier
+                                        business schools.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+</body>
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        new Swiper(".mySwiper", {
+            loop: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            effect: "fade",
+            fadeEffect: {
+                crossFade: true
+            },
+            speed: 800,
+        });
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+        new Swiper(".testimonialSwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 3500,
+                disableOnInteraction: false,
+            },
+            navigation: {
+                nextEl: "#testimonial-next",
+                prevEl: "#testimonial-prev",
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 3,
+                    spaceBetween: 24,
+                },
+            },
+        });
+    });
+</script>
+
+</html>
